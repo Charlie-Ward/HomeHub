@@ -12,6 +12,10 @@ class Settings(BaseSettings):
 
     TIMEZONE: str
 
+    LATITUDE: float
+    LONGITUDE: float
+    WEATHER_UPDATE_INTERVAL: int
+
     class Config:
         env_file = ".env"
 
