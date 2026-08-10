@@ -26,6 +26,8 @@ class Weather(Base):
 
     weather_code: Mapped[int]
 
+    precipitation_probability: Mapped[float]
+
     recorded_at: Mapped[datetime] = mapped_column(
         default=datetime.utcnow
     )

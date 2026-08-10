@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.v1.router import api_router
 from app.core.settings import settings
@@ -16,6 +17,21 @@ app = FastAPI(
     version=settings.VERSION
 )
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://192.168.86.234:5173",
+        "http://192.168.86.234:4173",
+        "http://192.168.86.234",
+        "http://localhost",
+        "http://127.0.0.1",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 app.include_router(api_router)
 
@@ -28,6 +44,8 @@ def startup():
     logger.info(
         "Starting up application"
     )
+
+    update_weather()
 
     scheduler.add_job(
         update_weather,

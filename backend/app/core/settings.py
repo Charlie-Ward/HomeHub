@@ -16,6 +16,8 @@ class Settings(BaseSettings):
     LONGITUDE: float
     WEATHER_UPDATE_INTERVAL: int
 
+    CARDIFF_UPRN: str
+
     class Config:
         env_file = ".env"
 

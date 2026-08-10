@@ -16,6 +16,8 @@ class WeatherResponse(BaseModel):
 
     weather_code: int
 
+    precipitation_probability: float
+
     recorded_at: datetime
 
 

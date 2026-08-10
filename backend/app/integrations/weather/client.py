@@ -33,7 +33,8 @@ class WeatherClient:
                     "relative_humidity_2m",
                     "apparent_temperature",
                     "wind_speed_10m",
-                    "weather_code"
+                    "weather_code",
+                    "precipitation_probability",
                 ])
 
         }

@@ -1,0 +1,11 @@
+chromium \
+    --user-data-dir="$HOME/.config/homehub-chromium" \
+    --kiosk \
+    --noerrdialogs \
+    --disable-infobars \
+    --disable-session-crashed-bubble \
+    --no-first-run \
+    --start-maximized \
+    --enable-features=OverlayScrollbar,OverlayScrollbarFlashAfterAnyScrollUpdate,OverlayScrollbarFlashWhenMouseEnter \
+    --overscroll-history-navigation=0 \
+    http://localhost

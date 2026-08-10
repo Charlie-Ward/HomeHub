@@ -22,6 +22,9 @@ def map_weather_response(data):
 
 
         "weather_code":
-            current["weather_code"]
+            current["weather_code"],
+
+        "precipitation_probability":
+            current["precipitation_probability"]
 
     }
